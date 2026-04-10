@@ -1,0 +1,137 @@
+Screen {
+    layout: vertical;
+    background: #11161c;
+    color: #f3f4f6;
+}
+
+#shell {
+    height: 1fr;
+}
+
+#explorer-pane {
+    width: 34;
+    min-width: 28;
+    border: tall #2b3340;
+    background: #161c24;
+    padding: 1;
+}
+
+#pane-resize-handle {
+    width: 1;
+    min-width: 1;
+    height: 1fr;
+    background: #26313d;
+}
+
+#pane-resize-handle:hover {
+    background: #f4d35e;
+}
+
+#detail-pane {
+    border: tall #2b3340;
+    background: #0d1319;
+    padding: 1;
+}
+
+#filter-input {
+    margin-bottom: 1;
+}
+
+#resource-tabs,
+#detail-tabs {
+    height: 1fr;
+}
+
+#explorer-summary {
+    margin-top: 1;
+    color: #93a1b1;
+    height: auto;
+}
+
+ListView {
+    background: transparent;
+    border: round #26313d;
+}
+
+.resource-item {
+    height: auto;
+    padding: 0 1;
+}
+
+.resource-title {
+    text-style: bold;
+}
+
+.resource-subtitle {
+    color: #8fa0b2;
+}
+
+.resource-placeholder {
+    color: #687485;
+    text-style: italic;
+}
+
+#detail-title {
+    margin-bottom: 1;
+    text-style: bold;
+    color: #f4d35e;
+    height: auto;
+}
+
+#detail-info {
+    height: 1fr;
+    padding: 1;
+    background: #11161c;
+    border: round #26313d;
+}
+
+#actions-panel,
+#graph-panel {
+    height: 1fr;
+}
+
+#graph-field-list {
+    width: 38;
+    min-width: 28;
+    margin-right: 1;
+    border: round #26313d;
+    background: #101820;
+}
+
+#graph-plot-panel {
+    height: 1fr;
+}
+
+#action-hint,
+#graph-summary {
+    margin-bottom: 1;
+    height: auto;
+    color: #9fb2c8;
+}
+
+#action-type,
+#action-value,
+#action-body,
+#action-run,
+#action-log,
+#graph-chart {
+    margin-top: 1;
+}
+
+#action-body {
+    height: 8;
+    border: round #26313d;
+}
+
+#action-log,
+#stream-log {
+    border: round #26313d;
+    background: #101820;
+}
+
+#graph-chart {
+    height: 14;
+    padding: 1;
+    border: round #26313d;
+    background: #101820;
+}
